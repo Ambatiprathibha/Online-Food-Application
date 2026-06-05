@@ -1,0 +1,111 @@
+@charset "UTF-8";
+/* ========== Reset & Base ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  padding: 20px;
+}
+
+/* ========== Container & Header ========== */
+.checkout-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #ff5722;
+}
+
+/* ========== Form Sections ========== */
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* ========== Form Fields ========== */
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input, select {
+  padding: 0.6rem 1rem;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #ff5722;
+  box-shadow: 0 0 8px rgba(255, 87, 34, 0.2);
+  outline: none;
+}
+
+/* ========== Button ========== */
+button#placeOrder {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #ff5722;
+  border: none;
+  color: #fff;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button#placeOrder:hover {
+  background-color: #e64a19;
+}
+
+/* ========== Card Details Hidden by Default ========== */
+.card-details {
+  margin-top: 20px;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 600px) {
+  .checkout-container {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  input, select {
+    font-size: 0.95rem;
+  }
+}

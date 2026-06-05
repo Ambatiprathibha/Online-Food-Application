@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f8f9fa, #ffffff, #e9ecef); /* soft white-gray tones */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding-bottom: 200px;
+}
+
+.confirmation-container {
+    background: linear-gradient(135deg, #fff3e0, #ffffff); /* soft orange to white */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    max-width: 650px;
+    z-index: 1;
+}
+
+.confirmation-container h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.confirmation-container p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.btn-home {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #ff6f61;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-home:hover {
+    background-color: #e55b4d;
+}
+
+/* Moving Image */
+.moving-image-container {
+    position: fixed;
+    bottom: 150px;
+    width: 100%;
+    height: 120px;
+    pointer-events: none;
+}
+
+.moving-image {
+    position: absolute;
+    left: -300px;
+    width: 250px;
+    height: auto;
+    animation: slideRight 8s linear infinite;
+    background: transparent; 
+    border-radius:40px;/* Ensures no extra background */
+}
+
+
+@keyframes slideRight {
+    0% { left: -300px; }
+    100% { left: 100%; }
+}
+
+/* Road */
+.road {
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 30px;
+    background: #333;
+    box-shadow: inset 0 5px 0 #555;
+    z-index: 0;
+}
+
+.road::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-image: repeating-linear-gradient(
+        to right,
+        white 0,
+        white 40px,
+        transparent 40px,
+        transparent 80px
+    );
+    transform: translateY(-50%);
+}
